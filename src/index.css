@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{
+  --green:#0b7a43; --green-dark:#065f35;
+  --surface:#f6f8fb; --card:#ffffff; --ink:#1a2a3a; --muted:#64748b; --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8fb;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+input,select,button{font-family:inherit}
+.no-scrollbar::-webkit-scrollbar{display:none}
+.no-scrollbar{scrollbar-width:none}
+.clean-table{border-collapse:collapse}
+.clean-table th,.clean-table td{border:1px solid #e2e8f0}
+.clean-table thead th{background:#f1f5f9}
